@@ -1,0 +1,101 @@
+/* Màu chữ và nền cơ bản */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  color: #111827;
+}
+
+/* 1. Skip link: ẩn khi bình thường, hiện ra khi nhấn Tab (:focus) */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background-color: #111827;
+  color: #ffffff;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* 2. Thanh điều hướng (dùng Flex + 3 thuộc tính tạo kiểu) */
+nav {
+  background-color: #1d4ed8;
+  padding: 12px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 3. Hiệu ứng :hover */
+nav a:hover {
+  text-decoration: underline;
+  color: #fde047;
+}
+
+/* Vùng nội dung chính */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* 4. Box model cho ảnh: border, padding, border-radius */
+img {
+  max-width: 100%;
+  border: 2px solid #1d4ed8;
+  padding: 5px;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+/* 5. Bố cục Grid 2 cột */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* 6. Bố cục Flex cho danh sách ảnh */
+.flex-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.flex-gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* 7. Bộ chọn :nth-child đổi kiểu bo góc cho ảnh chẵn */
+.flex-gallery img:nth-child(even) {
+  border-radius: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  background-color: #e5e7eb;
+  margin-top: 30px;
+}
+h1 {
+    text-align: center;
+}
